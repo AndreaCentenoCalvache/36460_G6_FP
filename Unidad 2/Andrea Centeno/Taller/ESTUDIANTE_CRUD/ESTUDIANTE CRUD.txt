@@ -1,0 +1,3 @@
+L00465921|Centeno Calvache|Andrea Carolina|accenteno@espe.edu.ec|10.35|15.50|17.50|14.45|APROBADO
+L00460946| Cumbal Quishpe|Diego Enrique|decumbal1@espe.edu.ec|11.00|14.00|17.00|14.00|APROBADO
+L00465582|Huailla Agualongo|Marco Antonio |mahuailla@espe.edu.ec|15.00|17.00|19.00|17.00|APROBADO
