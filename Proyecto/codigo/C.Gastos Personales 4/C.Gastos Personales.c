@@ -1,4 +1,5 @@
 //Revision del codio se hizo 04/12/2026b JRUIZ
+//hola
 /*Calculadora de Gastos Personales
 Asignatura:Fundamentos de Programacion
 Carrera:Electronica y Automatizacion
