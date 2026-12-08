@@ -1,3 +1,4 @@
+/REVISADO POR JULIAN HERNANDEZ//
 
 /*Calculadora de Gastos Personales
 Asignatura:Fundamentos de Programacion
