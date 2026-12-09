@@ -1,3 +1,5 @@
+//Revisado/
+
 /* Problema 1.1: Media de dos valores
    Enunciado: leer dos numeros por teclado e imprimir su media.
    Autor: Julián Hernández */
