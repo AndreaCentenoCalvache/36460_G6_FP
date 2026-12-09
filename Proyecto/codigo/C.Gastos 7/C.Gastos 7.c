@@ -1,21 +1,23 @@
+//Revisado por Julian Hernandez//
+
 /*Proyecto: Calculadora de Gastos Personales
-  Asignatura: Fundamentos de ProgramaciÛn
-  Carrera: ElectrÛnica y AutomatizaciÛn
-  Integrantes: Centeno Andrea, Hern·ndez Juli·n
+  Asignatura: Fundamentos de Programaci√≥n
+  Carrera: Electr√≥nica y Automatizaci√≥n
+  Integrantes: Centeno Andrea, Hern√°ndez Juli√°n
   NRC: 36460
 
-  OrganizaciÛn del cÛdigo (seg˙n los REQ del HU):
+  Organizaci√≥n del c√≥digo (seg√∫n los REQ del HU):
     REQ001  Bienvenida
     REQ002  Dinero disponible
-    REQ003  Men˙ principal (do-while + switch en main)
-    REQ004  Cat·logo de categorÌas
+    REQ003  Men√∫ principal (do-while + switch en main)
+    REQ004  Cat√°logo de categor√≠as
     REQ005  Registrar gasto          (case 1)
     REQ008  Calcular total           (case 2)
-    REQ006  Gasto por categorÌa      (case 3)
+    REQ006  Gasto por categor√≠a      (case 3)
     REQ007  Ver gastos               (case 4)
     REQ009  Ingresar dinero          (case 5)
     REQ003  Salir                    (case 6)
-    REQ0010 Guardado autom·tico en archivo
+    REQ0010 Guardado autom√°tico en archivo
  */
 
 #include <stdio.h>
@@ -48,7 +50,7 @@ const char *CATEGORIAS[NUM_CATEGORIAS] = {
 
 typedef struct {
     double monto;
-    int categoria;  /* Õndice en CATEGORIAS */
+    int categoria;  /* √çndice en CATEGORIAS */
     char fecha[11]; /* dd/mm/aaaa */
 } Gasto;
 
@@ -107,7 +109,7 @@ int main(void) {
         guardarDatos(lista, cantidad, saldo);
     }
 
-    /* REQ003: men˙ con do-while y switch hasta que el usuario elija salir */
+    /* REQ003: men√∫ con do-while y switch hasta que el usuario elija salir */
     do {
         limpiarPantalla();
         printf("-----------------------------------------\n");
@@ -126,7 +128,7 @@ int main(void) {
 
         switch (opcion) {
 
-            case 1: /* REQ005: Registrar gasto (monto, categorÌa y fecha) */
+            case 1: /* REQ005: Registrar gasto (monto, categor√≠a y fecha) */
                 if (cantidad >= MAX_GASTOS) {
                     printf("La lista de gastos esta llena.\n");
                 } else {
@@ -141,7 +143,7 @@ int main(void) {
                     if (g.monto > saldo) {
                         printf("No alcanza el dinero. Disponible: $%.2f\n", saldo);
                     } else {
-                        /* REQ004: cat·logo de categorÌas */
+                        /* REQ004: cat√°logo de categor√≠as */
                         limpiarPantalla();
                         printf(" REGISTRAR GASTO \n");
                         printf("Dinero disponible : $%.2f\n", saldo);
@@ -175,7 +177,7 @@ int main(void) {
                 printf("Dinero disponible      : $%.2f\n", saldo);
                 break;
 
-            case 3: /* REQ006: Gasto por categorÌa */
+            case 3: /* REQ006: Gasto por categor√≠a */
                 {
                     int c;
                     printf("GASTO POR CATEGORIA\n");
@@ -245,7 +247,7 @@ double pedirSaldoInicial(void) {
     return leerNumero("  Ingrese el monto disponible: $", 0.01, 1e9, 0);
 }
 
-/* REQ004: CAT¡LOGO DE CATEGORÕAS*/
+/* REQ004: CAT√ÅLOGO DE CATEGOR√çAS*/
 void mostrarCategorias(void) {
     int i;
     printf("Categorias:\n");
@@ -259,9 +261,9 @@ int leerCategoria(void) {
     return (int)leerNumero("Elija la categoria: ", 1, NUM_CATEGORIAS, 1) - 1;
 }
 
-/* Devuelve el Ìndice de una categorÌa a partir de su nombre ("Salud" -> 2).
-   TambiÈn acepta el Ìndice numÈrico (0 a 4) de archivos guardados antes.
-   Devuelve -1 si no es una categorÌa v·lida. */
+/* Devuelve el √≠ndice de una categor√≠a a partir de su nombre ("Salud" -> 2).
+   Tambi√©n acepta el √≠ndice num√©rico (0 a 4) de archivos guardados antes.
+   Devuelve -1 si no es una categor√≠a v√°lida. */
 int buscarCategoria(const char *texto) {
     int i;
     char *fin;
@@ -295,8 +297,8 @@ double sumar(const Gasto *lista, int cantidad, int categoria) {
     return acumulador;
 }
 
-/*REQ0010: GUARDADO AUTOM¡TICO
-Formato: lÌnea 1 = saldo; luego "monto Categoria fecha" por gasto,
+/*REQ0010: GUARDADO AUTOM√ÅTICO
+Formato: l√≠nea 1 = saldo; luego "monto Categoria fecha" por gasto,
 por ejemplo: 50.00 Transporte 10/12/2026*/
 
 void guardarDatos(const Gasto *lista, int cantidad, double saldo) {
@@ -345,7 +347,7 @@ int cargarDatos(Gasto *lista, int *cantidad, double *saldo) {
     return 1;
 }
 
-/*FUNCIONES DE APOYO Y VALIDACI”N*/
+/*FUNCIONES DE APOYO Y VALIDACI√ìN*/
 
 void leerLinea(const char *mensaje, char *destino) {
     int c;
