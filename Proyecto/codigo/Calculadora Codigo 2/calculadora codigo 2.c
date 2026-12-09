@@ -1,7 +1,9 @@
+/REVIEW/
+    
 /*Calculadora de Gastos Personales
 Asignatura:Fundamentos de Programacion
 Carrera:Electronica y Automatizacion
-Integgrantes: Centeno Andrea, Hern·ndez Juli·n
+Integgrantes: Centeno Andrea, Hern√°ndez Juli√°n
 NRC:36460
 */
 #include <stdio.h>
