@@ -1,10 +1,12 @@
+/revisado por Julian Hernandez/
+
 /*
- * RevisiÛn del cÛdigo: 07/12/2026
- * Autor/RevisiÛn: JRUIZ
+ * Revisi√≥n del c√≥digo: 07/12/2026
+ * Autor/Revisi√≥n: JRUIZ
  * Proyecto: Calculadora de Gastos Personales
- * Asignatura: Fundamentos de ProgramaciÛn
- * Carrera: ElectrÛnica y AutomatizaciÛn
- * Integrantes: Centeno Andrea, Hern·ndez Juli·n
+ * Asignatura: Fundamentos de Programaci√≥n
+ * Carrera: Electr√≥nica y Automatizaci√≥n
+ * Integrantes: Centeno Andrea, Hern√°ndez Juli√°n
  * NRC: 36460
  */
 
@@ -37,7 +39,7 @@ const char *CATEGORIAS[NUM_CATEGORIAS] = {
 
 typedef struct {
     double monto;
-    int categoria; /* Õndice en CATEGORIAS */
+    int categoria; /* √çndice en CATEGORIAS */
     char fecha[11]; /* dd/mm/aaaa */
 } Gasto;
 
@@ -66,7 +68,7 @@ int main(void) {
     pausar("Presione Enter para continuar...");
     limpiarPantalla();
 
-    /* REQ010 y REQ008: Carga inicial de datos o peticiÛn de saldo */
+    /* REQ010 y REQ008: Carga inicial de datos o petici√≥n de saldo */
     if (cargarDatos(lista, &cantidad, &saldo)) {
         printf("Se cargaron los datos guardados (%d gastos).\n", cantidad);
         pausar("Presione Enter para ir al menu...");
@@ -77,7 +79,7 @@ int main(void) {
     }
 
     do {
-        /* REQ002 y REQ007: Mostrar Men˙ Principal */
+        /* REQ002 y REQ007: Mostrar Men√∫ Principal */
         limpiarPantalla();
         printf("-----------------------------------------\n");
         printf("             MENU PRINCIPAL\n");
@@ -142,7 +144,7 @@ int main(void) {
                 printf("Dinero Inicial actual  : $%.2f\n", saldo);
                 break;
 
-            case 3: /* REQ004: Gasto por CategorÌa integrado paso a paso */
+            case 3: /* REQ004: Gasto por Categor√≠a integrado paso a paso */
                 {
                     int c;
                     printf("\n--- GASTO POR CATEGORIA ---\n");
@@ -191,8 +193,8 @@ int main(void) {
                 }
                 break;
 
-            case 6: /* OpciÛn de salida */
-                printf("\nDatos guardados en %s. °Hasta luego!\n", ARCHIVO);
+            case 6: /* Opci√≥n de salida */
+                printf("\nDatos guardados en %s. ¬°Hasta luego!\n", ARCHIVO);
                 break;
 
             default:
@@ -208,7 +210,7 @@ int main(void) {
     return 0;
 }
 
-/* FUNCIONES DE APOYO Y VALIDACI”N */
+/* FUNCIONES DE APOYO Y VALIDACI√ìN */
 
 void leerLinea(const char *mensaje, char *destino) {
     int c;
