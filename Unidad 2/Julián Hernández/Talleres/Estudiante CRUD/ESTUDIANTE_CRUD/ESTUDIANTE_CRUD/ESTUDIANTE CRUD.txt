@@ -1,0 +1,3 @@
+L00465656|Hernandez Juma|Julian Andres|jahernandez10@espe.edu.ec|13.50|14.00|14.50|14.00|APROBADO
+L00465921|Centeno Calvache|Andrea Carlina|accenteno@espe.edu.ec|10.32|12.50|19.50|14.11|APROBADO
+L00460790|Quelal|Mateo|dmquelall@espe.edu.ec|15.00|14.00|12.00|13.67|NO APROBADO
