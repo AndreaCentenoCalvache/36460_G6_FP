@@ -1,7 +1,9 @@
+/Revisado por Julian Hernandez/
+
 /*Calculadora de Gastos Personales
 Asignatura:Fundamentos de Programacion
 Carrera:Electronica y Automatizacion
-Integgrantes: Centeno Andrea, Hern·ndez Juli·n
+Integgrantes: Centeno Andrea, Hern√°ndez Juli√°n
 NRC:36460
 */
 #include <stdio.h>
@@ -34,9 +36,9 @@ typedef struct {
     char fecha[MAX_FECHA];
 } Gasto;
 
-/*NUEVAS FUNCIONES DE REDUCCI”N DE C”DIGO*/
+/*NUEVAS FUNCIONES DE REDUCCI√ìN DE C√ìDIGO*/
 
-/* Retorna 1 si est· vacÌa e imprime el aviso, reduciendo cÛdigo repetido */
+/* Retorna 1 si est√° vac√≠a e imprime el aviso, reduciendo c√≥digo repetido */
 int verificarListaVacia(int cantidad) {
     if (cantidad == 0) {
         printf("\nAun no hay gastos registrados.\n");
@@ -45,7 +47,7 @@ int verificarListaVacia(int cantidad) {
     return 0;
 }
 
-/* Centraliza la impresiÛn estandarizada de montos */
+/* Centraliza la impresi√≥n estandarizada de montos */
 void imprimirLineaTotal(const char *texto, double valor) {
     printf("%-15s $%.2f\n", texto, valor);
 }
