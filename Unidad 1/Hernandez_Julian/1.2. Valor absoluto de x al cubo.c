@@ -1,3 +1,4 @@
+/Revisado/
 /* Problema 1.2: Valor absoluto de x al cubo
    Enunciado: leer un numero por teclado y escribir por pantalla |x|^3.
    Elaborado por: Julián Hernández */
