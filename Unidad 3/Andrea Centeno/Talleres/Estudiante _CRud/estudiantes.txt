@@ -1,0 +1,5 @@
+L00465921|Centeno|Andrea|accenteno@espe.edu.ec|10.00|12.00|18.00|13.33|NO APROBADO
+L00460946|Cumbal|Diego|decumbal1@espe.edu.ec|15.00|12.00|18.00|15.00|APROBADO
+L00465582|Huailla|Marco|mahuailla@espe.edu.ec|15.00|16.00|10.00|13.67|NO APROBADO
+L00465656|Hernandez|Julian|jahernandez10@espe.edu.ec|16.00|14.00|15.00|15.00|APROBADO
+L00465892|Ortiz|Marcelo|jmortiz13@espe.edu.ec|16.00|18.00|19.00|17.67|APROBADO
