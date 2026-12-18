@@ -1,3 +1,7 @@
+/* Crud-Estudiante
+Nombre:Andrea Centeno
+NRC:36460
+*/
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
