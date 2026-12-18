@@ -1,19 +1,8 @@
 
 /*
-===============================================================================
-PROYECTO: CRUD DE ESTUDIANTES ESPE
-CÓDIGO DOCUMENTADO CON BUENAS PRÁCTICAS
 
-Buenas prácticas:
-1. Organizar el programa mediante funciones.
-2. Utilizar nombres descriptivos.
-3. Validar los datos antes de guardarlos.
-4. Limitar la lectura de cadenas para evitar desbordamientos.
-5. Comprobar la apertura de archivos.
-6. Cerrar los archivos después de utilizarlos.
-7. Reutilizar funciones.
-8. Utilizar punteros para modificar estructuras.
-===============================================================================
+
+
 */
 
 #include <stdio.h>
