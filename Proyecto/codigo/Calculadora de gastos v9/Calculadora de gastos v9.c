@@ -1,4 +1,4 @@
-
+//revisado con crud//
 /*Proyecto: Calculadora de Gastos Personales
   Asignatura: Fundamentos de Programacion
   Carrera: Electronica y Automatizacion
